@@ -1,0 +1,19 @@
+/*reset básico*/
+*{/*significa selecione todo o meu documento */
+    box-sizing: border-box;/* Serve para ativar o modelo de caixa de dentro do seu site asssim eu consigo definir: margim, border e padding*/
+    margin: 0%;/*controla a distancia das caixas*/
+    padding: 0%;/*controla o espaçamento das caixas*/
+}
+div{
+    background-color: rgb(0, 0, 0);/*muda a cor do fundo*/
+    color: crimson;/*é usado para colocar cor da fonte*/
+    width: 700px; /*controla a largura das caixas*/
+    height: 500px;/*controla a altura das caixas */
+    margin-top: 50px;/*coloca uma margim de um conteudo para o outro*/
+    border-radius: 150px;/*arredonda a borda*/
+    border: solid 30px rgb(0, 255, 255);/*coloca contorno na borda*/
+    padding: 100px;/*coloca espaçamento interno nas caixas*/
+    font-size: 30px;
+    text-align: center;
+    display: inline-block;
+}
